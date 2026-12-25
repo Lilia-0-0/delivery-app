@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Служба доставки — Вход</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="/css/index.css">
+</head>
+<body class="min-h-screen flex items-center justify-center bg-bg text-text font-main p-4">
+  <div class="w-full max-w-md bg-surface rounded-3xl border p-6">
+    <h1 class="text-2xl font-bold mb-4 text-center">Служба доставки</h1>
+
+    <form id="login-form" class="space-y-3">
+      <input id="login-email" type="email" placeholder="Email"
+             class="w-full border rounded-xl px-3 py-2 bg-bg" required>
+      <div class="relative">
+        <input id="login-password" type="password" placeholder="Пароль"
+               class="w-full border rounded-xl px-3 py-2 bg-bg pr-20" required>
+        <button type="button" data-toggle="login-password"
+                class="absolute right-2 top-1.5 text-xs border rounded-lg px-2 py-1">
+          Показать
+        </button>
+      </div>
+      <button class="bg-primary text-black w-full py-2 rounded-xl hover:opacity-90">Войти</button>
+    </form>
+
+    <hr class="my-4">
+
+    <form id="register-form" class="space-y-3">
+      <input id="reg-email" type="email" placeholder="Email"
+             class="w-full border rounded-xl px-3 py-2 bg-bg" required>
+      <div class="relative">
+        <input id="reg-password" type="password" placeholder="Пароль (мин. 6)"
+               class="w-full border rounded-xl px-3 py-2 bg-bg pr-20" required>
+        <button type="button" data-toggle="reg-password"
+                class="absolute right-2 top-1.5 text-xs border rounded-lg px-2 py-1">
+          Показать
+        </button>
+      </div>
+      <button class="bg-primary text-black w-full py-2 rounded-xl hover:opacity-90">
+        Зарегистрироваться
+      </button>
+    </form>
+
+    <p id="message" class="mt-4 text-sm text-danger text-center"></p>
+  </div>
+
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>
